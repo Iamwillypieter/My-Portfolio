@@ -44,7 +44,7 @@ export default function ExperienceSection() {
     const handleStats = (entries) => {
       if (entries[0].isIntersecting) {
         animateValue(0, 1, 1500, (val) => setStats((s) => ({ ...s, years: val })));
-        animateValue(0, 3, 1800, (val) => setStats((s) => ({ ...s, projects: val })));
+        animateValue(0, 4, 1800, (val) => setStats((s) => ({ ...s, projects: val })));
         animateValue(0, 100, 2000, (val) => setStats((s) => ({ ...s, satisfaction: val })));
         observerStats.disconnect();
       }

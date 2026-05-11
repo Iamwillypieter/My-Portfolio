@@ -180,7 +180,7 @@ export default function ServicesSection({ handleContact }) {
           <div className="cap-grid">
             {[
               { icon: "📊", title: "Data Analytics", desc: "Transform raw metrics into actionable insights with custom dashboards & reporting pipelines.", tech: ["Python", "PostgreSQL"] },
-              { icon: "🔧", title: "DevOps & Cloud", desc: "Automate deployment, monitoring & scaling with modern CI/CD & cloud infrastructure.", tech: ["GitHub Actions"] },
+              { icon: "🤖", title: "AI Agent", desc: "Build a sytem with AI Agent to make job easily. Using Specs Driven Development.", tech: ["Kiro"] },
               { icon: "🎨", title: "UI/UX Engineering", desc: "Research-driven interfaces that balance aesthetics with usability & conversion.", tech: ["Figma", "React"] },
             ].map((cap, i) => (
               <div key={i} className="cap-card">
@@ -200,7 +200,7 @@ export default function ServicesSection({ handleContact }) {
           <div className="dash-card">
             <span className="dash-icon">🎯</span>
             <div className="dash-content">
-              <span className="dash-value">3</span>
+              <span className="dash-value">4</span>
               <span className="dash-label">Systems Deployed</span>
             </div>
           </div>

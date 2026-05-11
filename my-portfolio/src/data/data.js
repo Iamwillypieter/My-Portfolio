@@ -1,6 +1,7 @@
 import cidashboard from "../assets/cidashboard.png";
 import cicard from "../assets/cicard.png";
 import attendance from "../assets/attendance.png";
+import pos from "../assets/pos.png";
 
 
 export const educationData = [
@@ -72,6 +73,17 @@ export const projectsData = [
     tech: ["React", "Python"],
     liveUrl: "#",
     sourceUrl: "https://github.com/Iamwillypieter/Sort-Absensi-Canang-Indah",
+    featured: false
+  },
+  {
+    id: 4,
+    title: "POS System with Kiro AI Agent",
+    desc: "Building a POS system integrated with Kiro AI Agent to help me make a Website for my project, and then make Requirements, Design and Task to easy me to make the project.",
+    image: pos,
+    category: "web",
+    tech: ["React", "Node.js", "MongoDB", "Kiro AI Agent"],
+    liveUrl: "#",
+    sourceUrl: "https://github.com/Iamwillypieter/POS_System_Motor",
     featured: false
   }
 ];

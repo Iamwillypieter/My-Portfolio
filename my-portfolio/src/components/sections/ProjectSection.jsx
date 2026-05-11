@@ -9,8 +9,8 @@ export default function ProjectSection() {
   const sectionRef = useRef(null);
 
   // Filter projects
-  const filteredProjects = activeFilter === "all" 
-    ? projectsData 
+  const filteredProjects = activeFilter === "all"
+    ? projectsData
     : projectsData.filter(project => project.category === activeFilter);
 
   // Intersection Observer for scroll animations
@@ -68,13 +68,13 @@ export default function ProjectSection() {
             <span className="badge-icon">🚀</span>
             <span>Featured Work</span>
           </div>
-          
+
           <h2 className="section-title">
             My <span className="title-accent">Projects</span>
           </h2>
-          
+
           <p className="section-description">
-            Crafting <span className="text-highlight">digital experiences</span> that merge 
+            Crafting <span className="text-highlight">digital experiences</span> that merge
             aesthetics with performance, built with modern technologies and best practices.
           </p>
         </div>
@@ -99,7 +99,7 @@ export default function ProjectSection() {
           {filteredProjects.map((project, index) => {
             const isVisible = visibleProjects.includes(project.id);
             const isFeatured = project.featured;
-            
+
             return (
               <article
                 key={project.id}
@@ -121,10 +121,10 @@ export default function ProjectSection() {
 
                 {/* Image Wrapper */}
                 <div className="project-image-wrapper">
-                  <img 
-                    src={project.image} 
-                    alt={project.title} 
-                    className="project-image" 
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="project-image"
                     loading="lazy"
                   />
                   <div className="project-overlay">
@@ -140,7 +140,7 @@ export default function ProjectSection() {
                 <div className="project-info">
                   <h3 className="project-title">{project.title}</h3>
                   <p className="project-desc">{project.desc}</p>
-                  
+
                   {/* Tech Stack */}
                   <div className="tech-stack">
                     {project.tech.map((tech, idx) => (
@@ -165,8 +165,8 @@ export default function ProjectSection() {
                       </a>
                     )} */}
                     {project.sourceUrl && (
-                      <a 
-                        href={project.sourceUrl} 
+                      <a
+                        href={project.sourceUrl}
                         className="action-link source"
                         onClick={(e) => e.stopPropagation()}
                         target="_blank"
@@ -190,7 +190,7 @@ export default function ProjectSection() {
           <div className="empty-state">
             <span className="empty-icon">🔍</span>
             <p>No projects found for this category.</p>
-            <button 
+            <button
               className="btn-reset-filter"
               onClick={() => setActiveFilter("all")}
             >
@@ -211,40 +211,37 @@ export default function ProjectSection() {
 
       {/* Project Modal */}
       {selectedProject && (
-        <div 
+        <div
           className="project-modal-overlay"
           onClick={() => setSelectedProject(null)}
           role="dialog"
           aria-modal="true"
-          aria-labelledby="modal-title"
         >
-          <div 
+          <div
             className="project-modal"
             onClick={(e) => e.stopPropagation()}
           >
-            <button 
+            <button
               className="modal-close"
               onClick={() => setSelectedProject(null)}
-              aria-label="Close modal"
             >
               ✕
             </button>
-            
+
             <div className="modal-content">
-              <div className="modal-image-wrapper">
-                <img 
-                  src={selectedProject.image} 
+              {/* Pastikan wrapper ini ada untuk kontrol ukuran gambar */}
+              <div className="modal-image-container">
+                <img
+                  src={selectedProject.image}
                   alt={selectedProject.title}
-                  className="modal-image"
+                  className="modal-full-image"
                 />
               </div>
-              
+
               <div className="modal-body">
-                <h3 id="modal-title" className="modal-title">
-                  {selectedProject.title}
-                </h3>
+                <h3 className="modal-title">{selectedProject.title}</h3>
                 <p className="modal-desc">{selectedProject.desc}</p>
-                
+
                 <div className="modal-tech">
                   <span className="tech-label">Technologies:</span>
                   <div className="modal-tech-tags">
@@ -253,20 +250,10 @@ export default function ProjectSection() {
                     ))}
                   </div>
                 </div>
-                
+
                 <div className="modal-actions">
-                  {/* {selectedProject.liveUrl && (
-                    <a 
-                      href={selectedProject.liveUrl}
-                      className="btn-modal-primary"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      🔗 View Live Demo
-                    </a>
-                  )} */}
                   {selectedProject.sourceUrl && (
-                    <a 
+                    <a
                       href={selectedProject.sourceUrl}
                       className="btn-modal-secondary"
                       target="_blank"

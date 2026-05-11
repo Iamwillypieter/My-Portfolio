@@ -141,7 +141,7 @@ export default function HeroSection({ handleContact }) {
             <div className="floating-badge badge-projects">
               <div className="badge-icon">✨</div>
               <div>
-                <p className="badge-value">3 Projects</p>
+                <p className="badge-value">4 Projects</p>
                 <p className="badge-label">Completed</p>
               </div>
             </div>
@@ -174,6 +174,7 @@ export default function HeroSection({ handleContact }) {
               <span className="tech-item">🐍 Python</span>
               <span className="tech-item">🎨 Figma</span>
               <span className="tech-item">📦 Git/Github</span>
+              <span className="tech-item">☁️ Kiro AWS AI Agent</span>
             </React.Fragment>
           ))}
         </div>

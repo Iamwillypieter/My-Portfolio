@@ -83,7 +83,7 @@ export const projectsData = [
     category: "web",
     tech: ["React", "Node.js", "MongoDB", "Kiro AI Agent"],
     liveUrl: "#",
-    sourceUrl: "https://github.com/Iamwillypieter/POS_System_Motor",
+    sourceUrl: "https://www.talaupan.my.id",
     featured: false
   }
 ];

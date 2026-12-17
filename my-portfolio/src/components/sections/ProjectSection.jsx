@@ -259,7 +259,7 @@ export default function ProjectSection() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      💻 View Source Code
+                      💻 View Project
                     </a>
                   )}
                 </div>
